@@ -168,7 +168,7 @@ export function buildSafeTxBuilderJson(params: {
 }
 
 export function encodeDelegateCall(
-  fn: 'acceptClaimAndDeliverNFT' | 'submitClaimForVote' | 'resolveVoteAndDeliverNFT' | 'cancelAndWithdrawToOwner' | 'sweepNftToOwner' | 'sweepFundsToOwner',
+  fn: 'initializeAndCreate' | 'acceptClaimAndDeliverNFT' | 'submitClaimForVote' | 'resolveVoteAndDeliverNFT' | 'cancelAndWithdrawToOwner' | 'sweepNftToOwner' | 'sweepFundsToOwner',
   args: readonly unknown[]
 ): `0x${string}` {
   return encodeFunctionData({
