@@ -1,0 +1,5 @@
+{
+  "name": "SmartPOIDH",
+  "description": "Non-custodial Smart Wallet Frontend & EIP-7702 Compatibility Layer for POIDH V3 (Safe, Coinbase Smart Wallet, ERC-4337, EIP-7702).",
+  "iconPath": "og.png"
+}

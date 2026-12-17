@@ -1,0 +1,55 @@
+{
+  "bountyUrl": "https://poidh.xyz/base/bounty/1608",
+  "baseMainnet": {
+    "chain": "base",
+    "chainId": 8453,
+    "explorerBase": "https://basescan.org",
+    "poidhV3": "0x5555Fa783936C260f77385b4E153B9725feF1719",
+    "poidhNft": "0x27E117Cc9A8DA363442e7Bd0618939E3EEEACF6A",
+    "directory": "0x208ba91c8fb05145d48f0b6cdc2efe92f608e26c",
+    "delegateImpl": "0x44707b26b6c36f97477d164a6084240c9e93e6d9",
+    "safeProxy": "0xb0a4cd57b2e2583823e5bfa38331281afe91117a",
+    "liveDelegatedEoa": "0x76Eef17930fd8BCfB5aEF8BC3cc3253c8a10128B",
+    "txs": {
+      "deployDirectory": "0x282aec22fba21323b49851b0683f853c43b29e9db7ee975ea1a5b5e08bdc4e06",
+      "deployDelegate": "0x482f56fb0252e0d57687470274bb73b84965526401e680fa2f3dbbfa3a3aa549",
+      "deploySafe": "0x22e62ae5eeb78adb4cbb7edbb932efbde9d177fd4ee7e8d3a64b3ad760259d26"
+    }
+  },
+  "baseSepoliaE2E": {
+    "chain": "base-sepolia",
+    "chainId": 84532,
+    "explorerBase": "https://sepolia.basescan.org",
+    "poidhV3": "0x20ae2b57a7888dce926439bebdd60c7169e19e4f",
+    "poidhNft": "0xc6bbb26671392ca643ad7c3ebc94b9cd18bb543f",
+    "directory": "0x3a89c5babc1e3dc53951630765c6ae890888c50c",
+    "delegateImpl": "0x6120523cb4fc0760f052a582ae49175685bf193f",
+    "safeFactory": "0xa6B71E26C5e0845f74c812102Ca7114b6a896AB2",
+    "safeProxy": "0x98A5d65066C5a2B5aAC9dB9d8dB3a44F993C01ab",
+    "eip7702RunnerProxy": "0x65fc4D6122392b014d39b26Ef042F28103ace5fa",
+    "bountyOnChainId": "0",
+    "claimId": "1",
+    "claimantAddress": "0xcF9848F6aD7bB91Be280a5cce577B30E1dCD1321",
+    "nftOwnerAfterAccept": "0x98A5d65066C5a2B5aAC9dB9d8dB3a44F993C01ab",
+    "draftCid": "bafkreibk5inddzrd6obxrrc4jlih3icpdsoperai7w3a2upak72fhjkgkm",
+    "draftTitle": "Visualize the global Base economy",
+    "txs": {
+      "deployPoidhNft": "0x660daa09cf870c447157b9ca22aca0495803d341c6b5c98b8587cb7c289e673b",
+      "deployPoidhV3": "0x3c2fcee8cb0d808e2066521355cb59c5bc84b462da7853bed33fc90af64b0e97",
+      "deployDirectory": "0x74c9c8e62098b1c7f4ebb5b13df98661b34af17b7df361fb72928bed72e61e47",
+      "deployDelegate": "0xfdb143c7ec1bf344fd6a177bf11c9396c02d5083cd1ac99c3baf9ccf7fdbd8dc",
+      "deploySafe": "0x5194eefc67f9b22a72bd7f07512e30d8950ec302ec919647e63287fe5ff62ed5",
+      "safeFundRunner": "0x9b24eff255f0a629ea8d8fdc4f070ca0fd2b96b3170a9c8512d7d2009179bc1e",
+      "eip7702CreateBounty": "0x90b66669fc41247f3c513762875fe0e5dcc128eac1a201bc2df8bc7cd5d35929",
+      "submitClaim": "0xc810e5568d706e332c0b6aaa8c658a164d04d50d97719cb13698fc0590a6309a",
+      "safeAcceptAndDeliverNft": "0x2a4bc4db91c7afd0d09cb979fb64414251234e19f9de0f990f3e8a6fe8b909fb",
+      "withdrawPayout": "0x49e288c04f6b896da8f0c729a29df8fb0de99aafe69cde32a6f763fb3cf735bb"
+    },
+    "verifiedAtUtc": "2026-12-17T06:16:39.194Z"
+  },
+  "foundryForkTests": {
+    "command": "forge test --fork-url https://base-rpc.publicnode.com -vv",
+    "passed": 10,
+    "failed": 0
+  }
+}
